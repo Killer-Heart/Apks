@@ -1,31 +1,14 @@
 {
-  "UpdateAvailable": true,
-  "UpdateUrl": "https://telegram.me/ThePhantomBackup",
-  "UpdateMessage": "🚀 NEW UPDATE AVAILABLE!**
-
-━━━━━━━━━━━━━━━━━━
-
-👨‍💻 Developer: Altaf Hussain
-
-Hey There! 👋
-
-An exciting update is currently in progress! We're working behind the scenes to improve your app experience with new enhancements, performance improvements, and important fixes.
-
-✨ **What's Happening?**
-- 🔧 Application is currently under maintenance.
-- 🚀 New improvements are being implemented.
-- ⚡ Better performance and smoother experience.
-
-⏳ **AUTOMATIC UPDATE NOTICE**
-
-The application will be automatically updated within the next 2 HOURS.
-
-Please be patient and keep the application installed. No manual action is required.
-
-━━━━━━━━━━━━━━━━━━
-
-❤️ Thank you for your patience and continued support!
-
-POWERED BY ALTAF HUSSAIN
-*Developer | Creator | Innovator*"
+  "show": true,
+  "force": true,
+  "version_name": "2.0.0",
+  "version_code": 2,
+  "title": "New Update Available! 🚀",
+  "message": "We've added new features and fixed bugs. Update now for the best experience!",
+  "update_url": "https://t.me/UnknownModzOfficial",
+  "changelog": [
+    "✅ New UI design",
+    "🐛 Bug fixes",
+    "⚡ Performance improvements"
+  ]
 }
