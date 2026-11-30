@@ -1,13 +1,7 @@
 {
-  "show": true,
-  "force": true,
-  "version_name": "2.0.0",
-  "version_code": 2,
-  "title": "New Update Available! 🚀",
-  "message": "We've added new features and fixed bugs. Update now for the best experience!",
-  "update_url": "https://t.me/UnknownModzOfficial",
-  "changelog": [
-    "✅ New UI design",
-    "🐛 Bug fixes",
-    "⚡ Performance improvements."
+  "UpdateAvailable": true,
+  "UpdateUrl": "https://telegram.me/ThePhantomBackup",
+  "UpdateMessage": "A new version of this mod is available! Please update to the latest version to continue using the app.",
+  "LaterButton": true,
+  "LaterButtonText": "LATER"
 }
